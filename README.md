@@ -1,7 +1,6 @@
 # Online Store — PHP & AJAX Final Exam (Topic A)
 
 **Student:** Meas Vathanakvisal
-**Course:** Developing Server-Side Applications Using PHP and AJAX  
 **Selected topic:** Topic A — Online Store (E-commerce)
 
 ## 1. Project overview
